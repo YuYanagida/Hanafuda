@@ -1,0 +1,242 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a2a166b4c2c548b991995a3cb1b2885, type: 3}
+  m_Name: CueSheet_Hanafuda
+  m_EditorClassIdentifier: 
+  cueSheet:
+    name: Hanafuda_CueSheet
+    throttleType: 0
+    throttleLimit: 0
+    volume: 1
+    pitch: 1
+    pitchInvert: 0
+    referenceSampleRate: 0
+    cueList:
+    - name: BGM
+      categoryId: 1819926273
+      throttleType: 0
+      throttleLimit: 0
+      volume: 1
+      volumeRange: 0
+      pitch: 1
+      pitchRange: 0
+      pitchInvert: 0
+      playType: 0
+      cueId: 1
+      trackList:
+      - name: BGM1
+        audioClip: {fileID: 8300000, guid: 0280080dd60441948b954d8617dfd1c9, type: 3}
+        volume: 0.8
+        volumeRange: 0
+        pitch: 1
+        pitchRange: 0
+        pitchInvert: 0
+        startSample: 0
+        endSample: 3805810
+        loopStartSample: 284342
+        isLoop: 1
+        randomWeight: 0
+        priority: 0
+        fadeTime: 0.2
+        id: b987a713-c7bc-4dd0-8669-4b15d1c19fc7
+        colorId: 
+      - name: BGM2
+        audioClip: {fileID: 8300000, guid: 54ba0ea50f840e34581aaaac36479308, type: 3}
+        volume: 1
+        volumeRange: 0
+        pitch: 1
+        pitchRange: 0
+        pitchInvert: 0
+        startSample: 0
+        endSample: 4734999
+        loopStartSample: 1605782
+        isLoop: 1
+        randomWeight: 0
+        priority: 0
+        fadeTime: 4
+        id: ef8c089b-e4ee-402e-957d-2a1d7e17acca
+        colorId: 
+      - name: BGM3
+        audioClip: {fileID: 8300000, guid: 8a706ec824c709b4ba49890d14cb852c, type: 3}
+        volume: 1
+        volumeRange: 0
+        pitch: 1
+        pitchRange: 0
+        pitchInvert: 0
+        startSample: 278305
+        endSample: 9386496
+        loopStartSample: 0
+        isLoop: 1
+        randomWeight: 0
+        priority: 0
+        fadeTime: 5
+        id: 5462f5ca-9024-49a4-a308-0416bc68dbf0
+        colorId: 
+      id: 468003d0-3245-481e-bf86-7dcf60534825
+      colorId: 
+    - name: SE
+      categoryId: 2068061064
+      throttleType: 0
+      throttleLimit: 0
+      volume: 1
+      volumeRange: 0
+      pitch: 1
+      pitchRange: 0
+      pitchInvert: 0
+      playType: 0
+      cueId: 2
+      trackList:
+      - name: Submit
+        audioClip: {fileID: 8300000, guid: 715d1732e0f67a54cb4a74bd0447c9fe, type: 3}
+        volume: 1
+        volumeRange: 0
+        pitch: 1
+        pitchRange: 0
+        pitchInvert: 0
+        startSample: 0
+        endSample: 58752
+        loopStartSample: 0
+        isLoop: 0
+        randomWeight: 0
+        priority: 0
+        fadeTime: 0
+        id: 22c3b40b-7a61-4587-a139-115431b0e3e3
+        colorId: 
+      - name: Enter
+        audioClip: {fileID: 8300000, guid: f2952944686387b4484997d24dbfedf5, type: 3}
+        volume: 1
+        volumeRange: 0
+        pitch: 1
+        pitchRange: 0
+        pitchInvert: 0
+        startSample: 0
+        endSample: 168192
+        loopStartSample: 0
+        isLoop: 0
+        randomWeight: 0
+        priority: 0
+        fadeTime: 0
+        id: 42806c61-ec95-46a1-9c6d-88c49c64ad0c
+        colorId: 
+      - name: Yaku
+        audioClip: {fileID: 8300000, guid: f2952944686387b4484997d24dbfedf5, type: 3}
+        volume: 1
+        volumeRange: 0
+        pitch: 1.4
+        pitchRange: 0
+        pitchInvert: 0
+        startSample: 0
+        endSample: 168192
+        loopStartSample: 0
+        isLoop: 0
+        randomWeight: 0
+        priority: 0
+        fadeTime: 0
+        id: 50557f78-98d1-4c76-9ea5-62c8f6a87111
+        colorId: 
+      - name: Card_Turn
+        audioClip: {fileID: 8300000, guid: 5b4214e960fef6047af7dad8acad50be, type: 3}
+        volume: 1
+        volumeRange: 0
+        pitch: 1
+        pitchRange: 0
+        pitchInvert: 0
+        startSample: 0
+        endSample: 33408
+        loopStartSample: 0
+        isLoop: 0
+        randomWeight: 0
+        priority: 0
+        fadeTime: 0
+        id: cfd44419-da6c-4beb-8251-d0aa37bec9b5
+        colorId: 
+      - name: Card_Put
+        audioClip: {fileID: 8300000, guid: cee3a332b4de02e4e8d7aaf7a996fad0, type: 3}
+        volume: 1
+        volumeRange: 0
+        pitch: 1.5
+        pitchRange: 0
+        pitchInvert: 0
+        startSample: 2732
+        endSample: 25344
+        loopStartSample: 0
+        isLoop: 0
+        randomWeight: 0
+        priority: 0
+        fadeTime: 0
+        id: cb62b42a-566f-4165-84ad-9cee62315545
+        colorId: 
+      - name: Card_Get
+        audioClip: {fileID: 8300000, guid: cee3a332b4de02e4e8d7aaf7a996fad0, type: 3}
+        volume: 1
+        volumeRange: 0
+        pitch: 1
+        pitchRange: 0
+        pitchInvert: 0
+        startSample: 1912
+        endSample: 25344
+        loopStartSample: 0
+        isLoop: 0
+        randomWeight: 0
+        priority: 0
+        fadeTime: 0
+        id: f30c270e-284a-40e5-a6ed-35e2a1b06133
+        colorId: 
+      - name: Card_Deal
+        audioClip: {fileID: 8300000, guid: e9c84fa1ffcbe2542a47b12e347510e2, type: 3}
+        volume: 1
+        volumeRange: 0
+        pitch: 1.2
+        pitchRange: 0
+        pitchInvert: 0
+        startSample: 0
+        endSample: 84096
+        loopStartSample: 0
+        isLoop: 0
+        randomWeight: 0
+        priority: 0
+        fadeTime: 0
+        id: a8255c6b-1e76-4c96-9043-acaf1646f7a2
+        colorId: 
+      - name: Card_Move
+        audioClip: {fileID: 8300000, guid: fb03827f3df21374c97759d1598a4ee6, type: 3}
+        volume: 0.135
+        volumeRange: 0
+        pitch: 2
+        pitchRange: 0
+        pitchInvert: 0
+        startSample: 7054
+        endSample: 81792
+        loopStartSample: 0
+        isLoop: 0
+        randomWeight: 0
+        priority: 0
+        fadeTime: 0
+        id: 06d2e907-cf30-446f-9a76-91f99a616c09
+        colorId: 
+      id: 410836c9-ffde-48b7-8c54-a5ea89e14088
+      colorId: 
+    - name: Voice
+      categoryId: 141976721
+      throttleType: 0
+      throttleLimit: 0
+      volume: 1
+      volumeRange: 0
+      pitch: 1
+      pitchRange: 0
+      pitchInvert: 0
+      playType: 0
+      cueId: 3
+      trackList: []
+      id: ad07c57e-c930-43e4-9899-e9aa43077134
+      colorId: 
+    id: bdba9272-2b78-4e9e-b132-72bd6615069d

@@ -1,0 +1,207 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e622dc78e4aa4c429c10dc58d87db94, type: 3}
+  m_Name: CardInfoSO
+  m_EditorClassIdentifier: Assembly-CSharp:MiniGame.Hanafuda.Card.DataStore:CardInfoSO
+  _cardInfo:
+  - _image: {fileID: -4997083649169451941, guid: 2d3e089cf35d5384fb0726ec14118533, type: 3}
+    _month: 0
+    _type: 0
+    _id: 101
+  - _image: {fileID: 4051181435277727016, guid: 169d9dda7f170af4f93f33387729f505, type: 3}
+    _month: 0
+    _type: 2
+    _id: 102
+  - _image: {fileID: -7763996188228391650, guid: 649290d728bdeef4f9f6ba4a484877da, type: 3}
+    _month: 0
+    _type: 3
+    _id: 103
+  - _image: {fileID: 7575550605356345673, guid: 94c902e6d7b2b824184fdb2813669d71, type: 3}
+    _month: 0
+    _type: 3
+    _id: 104
+  - _image: {fileID: -7839879915295807916, guid: 108824137986c0949a1a71c91ac5b330, type: 3}
+    _month: 1
+    _type: 1
+    _id: 201
+  - _image: {fileID: -5054354072510142373, guid: 426b6d58aecf5304f8e5a012850ee1c3, type: 3}
+    _month: 1
+    _type: 2
+    _id: 202
+  - _image: {fileID: -6247086529106331775, guid: f1258a37d30c63947a2613045c53a8ac, type: 3}
+    _month: 1
+    _type: 3
+    _id: 203
+  - _image: {fileID: -9020642414424164687, guid: 3759acb4f04daf34cb9341c4c6c9ddf4, type: 3}
+    _month: 1
+    _type: 3
+    _id: 204
+  - _image: {fileID: -2182188148919306188, guid: b0586b1bc72e2fc4e8d53912bbeb988e, type: 3}
+    _month: 2
+    _type: 0
+    _id: 301
+  - _image: {fileID: 615755038437913504, guid: 648948992e2645a419dd0f371ebc905a, type: 3}
+    _month: 2
+    _type: 2
+    _id: 302
+  - _image: {fileID: -7661354152801458640, guid: 44847ce465305554fbc01ba17e450a55, type: 3}
+    _month: 2
+    _type: 3
+    _id: 303
+  - _image: {fileID: -1688588014783574325, guid: 033a6280fe093524c91e6f970a8f4310, type: 3}
+    _month: 2
+    _type: 3
+    _id: 304
+  - _image: {fileID: -8949497390747026133, guid: fad2ea71f20f27d4388c0d33a735defb, type: 3}
+    _month: 3
+    _type: 1
+    _id: 401
+  - _image: {fileID: 7757424035824946143, guid: bd623af35abad3c458bd69cfd30c907a, type: 3}
+    _month: 3
+    _type: 2
+    _id: 402
+  - _image: {fileID: 6591202868154977775, guid: 3f3946f41b4efde4aa1b3076d566d79d, type: 3}
+    _month: 3
+    _type: 3
+    _id: 403
+  - _image: {fileID: 4165219887408745664, guid: 215bc6a3e764ac44d804f26e8b59feae, type: 3}
+    _month: 3
+    _type: 3
+    _id: 404
+  - _image: {fileID: 973086088560622036, guid: 76f8aeafba482c5458796ae64efb0c75, type: 3}
+    _month: 4
+    _type: 1
+    _id: 501
+  - _image: {fileID: -309003808067895579, guid: eea0015646844f940a7d4110108bf100, type: 3}
+    _month: 4
+    _type: 2
+    _id: 502
+  - _image: {fileID: 2373112774215956786, guid: 6c50f54ee4d807649b40af07abf45411, type: 3}
+    _month: 4
+    _type: 3
+    _id: 503
+  - _image: {fileID: 2114968781796485536, guid: 4087dc6a8059258498b83abbba57aa7e, type: 3}
+    _month: 4
+    _type: 3
+    _id: 504
+  - _image: {fileID: -4394370203619716861, guid: 81cff4ef59c2e094bacd6d2ed0c54c9f, type: 3}
+    _month: 5
+    _type: 1
+    _id: 601
+  - _image: {fileID: 1438843230722339085, guid: b2ced89617f303a43a05ae43000a8668, type: 3}
+    _month: 5
+    _type: 2
+    _id: 602
+  - _image: {fileID: 7022272036575009173, guid: f11523fca0cb371438a40b1d0dbdb43b, type: 3}
+    _month: 5
+    _type: 3
+    _id: 603
+  - _image: {fileID: 2123950682554729754, guid: 73389ab0141870e498492f5dcad536c5, type: 3}
+    _month: 5
+    _type: 3
+    _id: 604
+  - _image: {fileID: -4257567768653765574, guid: d6e149cb858237244a748779b887edaf, type: 3}
+    _month: 6
+    _type: 1
+    _id: 701
+  - _image: {fileID: 1151593761684780900, guid: 93b486bc819b9d742b88d6bec9293320, type: 3}
+    _month: 6
+    _type: 2
+    _id: 702
+  - _image: {fileID: -8326667514312490675, guid: fb9a28acc47846145b3d60d0b8fe9827, type: 3}
+    _month: 6
+    _type: 3
+    _id: 703
+  - _image: {fileID: 4755819362178782218, guid: ecaaaefe1b04c744a9e3fe374ac3e19b, type: 3}
+    _month: 6
+    _type: 3
+    _id: 704
+  - _image: {fileID: -1854482194673263866, guid: f92a4d2d5c5f4f84bbc3934c2bcd9613, type: 3}
+    _month: 7
+    _type: 0
+    _id: 801
+  - _image: {fileID: -466829120691217780, guid: 26b2c0311fd6c874eb87fe8168866059, type: 3}
+    _month: 7
+    _type: 1
+    _id: 802
+  - _image: {fileID: 8775962717363439924, guid: acc0ffeade9e30d40a691c15cee9ca7d, type: 3}
+    _month: 7
+    _type: 3
+    _id: 803
+  - _image: {fileID: 5814700544516704774, guid: da238f77f9a714140bddb4568337e275, type: 3}
+    _month: 7
+    _type: 3
+    _id: 804
+  - _image: {fileID: -6052723499718393112, guid: b993598998fc54a4783532fc1de9eeef, type: 3}
+    _month: 8
+    _type: 4
+    _id: 901
+  - _image: {fileID: 1241106666937461502, guid: 62a8718bd33b9b64d80753ea5c5120d3, type: 3}
+    _month: 8
+    _type: 2
+    _id: 902
+  - _image: {fileID: -5241390341624270251, guid: 08a443c171886284d9201cb8a75d7787, type: 3}
+    _month: 8
+    _type: 3
+    _id: 903
+  - _image: {fileID: -1858664385540111453, guid: 9be05c39e79c1de478431e9f7a2128a2, type: 3}
+    _month: 8
+    _type: 3
+    _id: 904
+  - _image: {fileID: 2564346990621805407, guid: df1cf710f380633469c6b975532639ea, type: 3}
+    _month: 9
+    _type: 1
+    _id: 1001
+  - _image: {fileID: 8435508762906769620, guid: 011d115346b09b54eb2fb8cf86f924dc, type: 3}
+    _month: 9
+    _type: 2
+    _id: 1002
+  - _image: {fileID: 2096725487541528422, guid: 6861a9a8a5661a54e8c511427e8c4b8a, type: 3}
+    _month: 9
+    _type: 3
+    _id: 1003
+  - _image: {fileID: -4805986329741830280, guid: 43ee81b1072750c4daec91da5c193972, type: 3}
+    _month: 9
+    _type: 3
+    _id: 1004
+  - _image: {fileID: -9217921039700607361, guid: 8818cc8f318407e44829253653ba1da6, type: 3}
+    _month: 10
+    _type: 0
+    _id: 1101
+  - _image: {fileID: 5426438675565981282, guid: 47a220e7245ed3747832177cf32596f2, type: 3}
+    _month: 10
+    _type: 1
+    _id: 1102
+  - _image: {fileID: -3236716786768559889, guid: fecbe950a2fbda943ae493c18aebc563, type: 3}
+    _month: 10
+    _type: 2
+    _id: 1103
+  - _image: {fileID: 7750003058888709716, guid: f71aeeab2e139a543a4cad2ff1acfb14, type: 3}
+    _month: 10
+    _type: 3
+    _id: 1104
+  - _image: {fileID: -8489614506305983547, guid: 2e4d05d252fe57a4d9d12fe926be0499, type: 3}
+    _month: 11
+    _type: 0
+    _id: 1201
+  - _image: {fileID: -1516260240944751197, guid: c5415cfc59ea2334dbc3d611326ea35c, type: 3}
+    _month: 11
+    _type: 3
+    _id: 1202
+  - _image: {fileID: -4830421418159249498, guid: 69f5a16cc78b2ca4593710eeef2ec8b1, type: 3}
+    _month: 11
+    _type: 3
+    _id: 1203
+  - _image: {fileID: 6781503029468358040, guid: 6d68e3b3779a9ae4096b49a830ee6159, type: 3}
+    _month: 11
+    _type: 3
+    _id: 1204
